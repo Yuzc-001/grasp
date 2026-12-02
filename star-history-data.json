@@ -1,7 +1,7 @@
 {
   "repository": "Yuzc-001/grasp",
   "source": "stargazers-api",
-  "updatedAt": "2026-12-01T01:00:45.959Z",
+  "updatedAt": "2026-12-02T10:04:23.570Z",
   "series": [
     {
       "date": "2026-03-17",
@@ -1041,6 +1041,10 @@
     },
     {
       "date": "2026-12-01",
+      "count": 72
+    },
+    {
+      "date": "2026-12-02",
       "count": 72
     }
   ]
